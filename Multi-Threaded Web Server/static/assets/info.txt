@@ -1,0 +1,2 @@
+This is a plain text file served by the web server
+It demonstrates that server can send files other than html files.
